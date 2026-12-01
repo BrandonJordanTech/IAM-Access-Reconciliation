@@ -1,0 +1,4 @@
+"Name","Approved","Actual"
+"Sarah","AllEmployees;FinanceUsers","AllEmployees;HRPayroll"
+"Michael","AllEmployees;ITUsers","AllEmployees;ITUsers"
+"David","AllEmployees;HRUsers","AllEmployees"
